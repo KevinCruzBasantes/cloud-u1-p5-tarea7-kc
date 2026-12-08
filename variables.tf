@@ -20,8 +20,7 @@ variable "nombre_llave" {
     default = "mi-clave"
 }
 variable "cantidad_instancias" {
-    description = "Cantidad instancias"
-    type = number
-    default = 2
-
+  description = "Cantidad instancias"
+  type        = number
+  default     = 3
 }
